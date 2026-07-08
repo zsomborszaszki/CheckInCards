@@ -1,0 +1,44 @@
+.cal-sans-regular {
+  font-family: "Cal Sans", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+html,
+body {
+  background-color: #323a5b;
+  margin: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+  font-family: "Cal Sans", sans-serif;
+  font-size: 3vh;
+}
+
+.page {
+  min-height: 100%;
+}
+
+.login_island {
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+  width: 30vmin;
+  height: 30vmin;
+  padding: 50px;
+  background-color: rgb(71, 71, 71);
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Vertical centering */
+  align-items: center; /* Horizontal centering */
+  gap: 10px;
+}
+
+.buttons {
+  display: inline-flex;
+  gap: 10px;
+}
